@@ -8,13 +8,15 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://guidoquiz.it/">
 <link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0A4DA2">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Guido Quiz — App patente B con spiegazioni">
 <meta property="og:description" content="7.100+ domande ufficiali, tutte con spiegazione. Gratis su App Store.">
 <meta property="og:url" content="https://guidoquiz.it/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://guidoquiz.it/assets/icon.png">
+<meta property="og:image" content="https://guidoquiz.it/assets/og.png">
 
 <!-- Structured Data -->
 <script type="application/ld+json">
@@ -26,8 +28,7 @@
   "applicationCategory": "EducationApplication",
   "description": "App per prepararsi all'esame della patente B in Italia. 7.100+ domande ufficiali con spiegazioni.",
   "url": "https://guidoquiz.it",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "42" }
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
 }
 </script>
 
@@ -52,15 +53,20 @@
 </nav>
 
 <!-- HERO -->
-<div class="hero">
-  <div class="hero-badge">📱 App gratuita per iPhone · Quiz ufficiali del Ministero</div>
-  <h1>Passa l'esame patente<br><em>al primo colpo.</em></h1>
-  <p><strong>Guido Quiz è l'app</strong> con 7.100+ domande ufficiali del Ministero, tutte con spiegazione chiara. Scaricala gratis, studia 10 minuti al giorno, vai all'esame preparato.</p>
-  <a href="https://apps.apple.com/it/app/guido-quiz/id6791612131" class="hero-cta">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-    Scarica gratis su App Store
-  </a>
-  <span class="hero-sub">Android in arrivo · <a href="/android/" style="color:var(--purple);text-decoration:none;">Registrati per la beta →</a></span>
+<div class="hero hero-app">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-badge">App gratuita per iPhone · Domande ufficiali del Ministero</div>
+      <h1>Passa l'esame della patente <em>capendo il perché.</em></h1>
+      <div class="guido-bubble"><span class="g" aria-hidden="true">G</span><p>Ciao, sono Guido! Ogni domanda del quiz ha la sua spiegazione: capisci la regola e la riconosci anche nelle domande che non hai mai visto.</p></div>
+      <a href="https://apps.apple.com/it/app/guido-quiz/id6791612131" class="hero-cta">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        Scarica gratis su App Store
+      </a>
+      <span class="hero-sub">Android in arrivo · <a href="/android/" style="color:var(--purple);text-decoration:none;">Registrati per la beta →</a></span>
+    </div>
+    <div class="phone"><img src="/assets/app/domanda.webp" width="540" height="1170" alt="Una domanda del quiz con la spiegazione di Guido"></div>
+  </div>
 </div>
 
 <!-- STATS -->
@@ -79,8 +85,8 @@
       <div class="stat-label">per iniziare</div>
     </div>
     <div>
-      <div class="stat-num">40</div>
-      <div class="stat-label">domande per esame simulato</div>
+      <div class="stat-num">30</div>
+      <div class="stat-label">domande per esame simulato, come quello vero</div>
     </div>
   </div>
 </div>
@@ -92,47 +98,69 @@
     <h2 class="section-title">Non solo la risposta. Il perché.</h2>
     <p class="section-sub">La differenza tra chi passa e chi ripete è capire la regola, non memorizzare la risposta. Guido ti spiega tutto.</p>
     <div class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon">💡</div>
+      <div class="sign-card blue"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>
         <div class="feature-title">Spiegazioni su ogni risposta</div>
-        <div class="feature-desc">Ogni domanda ha una spiegazione che ti dice il perché — articolo del CdS, logica della norma, trappole frequenti. Capisci, non memorizzi.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📊</div>
-        <div class="feature-title">Punteggio di prontezza giornaliero</div>
-        <div class="feature-desc">Guido calcola ogni giorno quanto sei pronto per l'esame. Vedi i tuoi punti forti, le aree da ripassare, e il progresso settimana per settimana.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">⏱️</div>
-        <div class="feature-title">Esami simulati illimitati</div>
-        <div class="feature-desc">40 domande, 30 minuti: identico all'esame reale. Correzione immediata con spiegazioni complete. Allenati finché sei pronto.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🤖</div>
-        <div class="feature-title">Guido AI</div>
-        <div class="feature-desc">Hai un dubbio sul Codice della Strada? Chiedi a Guido. Risponde come un istruttore esperto, in pochi secondi, sempre disponibile.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📱</div>
-        <div class="feature-title">Studia dove vuoi</div>
-        <div class="feature-desc">In autobus, in pausa pranzo, prima di dormire. L'app è ottimizzata per sessioni brevi e frequenti — il modo più efficace per prepararsi.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎯</div>
-        <div class="feature-title">Domande per area tematica</div>
-        <div class="feature-desc">Segnaletica, precedenze, neopatentati, alcol e droghe: ripassa solo dove sbagli. Meno tempo perso, più risultati.</div>
-      </div>
+        <div class="feature-desc">Ogni domanda ha una spiegazione semplice che ti dice il perché: la regola, la logica, le trappole più frequenti. Capisci, non memorizzi.</div>
+      </div></div>
+      <div class="sign-card red"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+        <div class="feature-title">Esame simulato come quello vero</div>
+        <div class="feature-desc">30 domande vero/falso, 20 minuti, al massimo 3 errori. Alla fine rivedi ogni errore con Guido. Il primo esame è gratis.</div>
+      </div></div>
+      <div class="sign-card green"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+        <div class="feature-title">Sai quanto sei pronto</div>
+        <div class="feature-desc">La prontezza all'esame, calcolata in modo onesto: quante domande hai visto, quante ne sai, quali argomenti ti mettono in difficoltà.</div>
+      </div></div>
+      <div class="sign-card yellow"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>
+        <div class="feature-title">Ripassi i tuoi errori</div>
+        <div class="feature-desc">Le domande che sbagli tornano al momento giusto, finché non le sai davvero. Meno tempo perso, più risultati.</div>
+      </div></div>
+      <div class="sign-card blue"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>
+        <div class="feature-title">Chiedi a Guido</div>
+        <div class="feature-desc">Hai un dubbio su una domanda? Chiedilo a Guido e ti risponde come un istruttore, con parole semplici. Le prime domande sono gratis per tutti, poi sono incluse in Guido Premium.</div>
+      </div></div>
+      <div class="sign-card green"><div class="sign-inner">
+        <svg class="sign-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 14v7M10 12H3.5M14 12h6.5"/></svg>
+        <div class="feature-title">Anche la pratica</div>
+        <div class="feature-desc">Con «Metti in ordine» impari i controlli prima di partire e i passaggi per partire, nella sequenza giusta. Altri esercizi sono in arrivo.</div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCREENSHOTS -->
+<section style="background:var(--bg);border-top:1px solid var(--border);">
+  <div class="section-inner">
+    <p class="section-tag">Dentro l'app</p>
+    <h2 class="section-title">Guido ti accompagna fino all'esame</h2>
+    <p class="section-sub">All'inizio ti fa la tua «patente di Guido»: nome e foto, che resta sul tuo telefono. Da lì segue i tuoi progressi, argomento per argomento.</p>
+    <div class="shots">
+      <figure><div class="phone"><img src="/assets/app/domanda.webp" loading="lazy" width="540" height="1170" alt="Domanda con spiegazione"></div><figcaption>Il perché di ogni risposta</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app/home.webp" loading="lazy" width="540" height="1170" alt="Scheda Teoria"></div><figcaption>Teoria per argomenti</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app/esame.webp" loading="lazy" width="540" height="1170" alt="Esame simulato"></div><figcaption>Esame come quello vero</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app/progressi.webp" loading="lazy" width="540" height="1170" alt="Progressi e prontezza"></div><figcaption>Prontezza all'esame</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app/patente.webp" loading="lazy" width="540" height="1170" alt="La patente di Guido"></div><figcaption>La tua patente di Guido</figcaption></figure>
     </div>
   </div>
 </section>
 
 <!-- BLOG -->
-<section style="background:var(--bg);border-top:1px solid var(--border);">
+<section>
   <div class="section-inner">
     <p class="section-tag">Dal blog</p>
     <h2 class="section-title">Guide e consigli per l'esame</h2>
     <p class="section-sub">Articoli pratici scritti da chi conosce le domande del Ministero una per una.</p>
     <div class="blog-grid">
+      <a href="/blog/patente-b-teoria-e-pratica/" class="blog-card">
+        <span class="blog-tag">Novità</span>
+        <h3>Patente B: teoria e pratica, come arrivare pronto a tutti e due gli esami</h3>
+        <p>Trenta domande in venti minuti con tre errori concessi, e poi la guida: cosa chiede ogni prova, la sequenza giusta prima di partire e le novità di Guido Quiz 3.0.</p>
+        <span class="read-more">Leggi →</span>
+      </a>
       <a href="/blog/guida-sicura-stanchezza-colpi-di-sonno/" class="blog-card">
         <span class="blog-tag">Guida sicura</span>
         <h3>Stanchezza e colpi di sonno alla guida: i segnali e cosa fare</h3>
@@ -143,12 +171,6 @@
         <span class="blog-tag">Sanzioni</span>
         <h3>Hai finito i punti patente: cosa succede e come si fa la revisione</h3>
         <p>Saldo a zero: niente ritiro automatico, ma 30 giorni per chiedere l'esame di teoria e guida. Cosa succede se lo passi e se lo sbagli.</p>
-        <span class="read-more">Leggi →</span>
-      </a>
-      <a href="/blog/guida-senza-patente-o-patente-scaduta/" class="blog-card">
-        <span class="blog-tag">Sanzioni</span>
-        <h3>Ti fermano senza patente o con la patente scaduta: cosa rischi</h3>
-        <p>Dimenticata a casa, scaduta, foglio rosa senza accompagnatore o mai presa: quattro casi, dalla multa da 42 euro al fermo dell'auto.</p>
         <span class="read-more">Leggi →</span>
       </a>
 </div>
